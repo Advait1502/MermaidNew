@@ -186,8 +186,8 @@ suite('MermaidLibraryProvider Tests', function() {
   // setLibrary, onDidChangeMermaidLibrary
   test('should set library path and version', done => {
     const dummyUri =
-      'https://cdnjs.cloudflare.com/ajax/libs/mermaid/10.3.1/mermaid.min.js';
-    const dummyVersion = '10.3.0';
+      'https://cdnjs.cloudflare.com/ajax/libs/mermaid/11.7.1/mermaid.min.js';
+    const dummyVersion = '11.7.0';
 
     let libraryUri = 'uri not called';
     let libraryVersion = 'version not called';
